@@ -1,0 +1,2 @@
+# Bingotest
+Bingo
